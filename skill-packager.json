@@ -1,0 +1,40 @@
+{
+  "skills": [
+    {
+      "name": "telegram-webapps",
+      "source_path": "/Users/yaniv/Library/Application Support/Claude/local-agent-mode-sessions/4c795937-1e60-46c6-b35f-70f354089100/fa749854-7acd-4960-a334-ad42dfe81a60/rpm/plugin_01TGPuaRGgPuRDwV92iZbk2g/skills/telegram-webapps",
+      "description": "Build Telegram Mini Apps (Web Apps) \u2014 interactive web applications embedded inside Telegram. Use when the user asks to \"create a Telegram Mini App\", \"build a Telegram Web App\", \"add a web app to my Telegram bot\", \"make a TWA\", or wants to use window.Telegram.WebApp API, integrate a bot with a frontend, implement initData validation, accept Telegram Stars payments, add navigation between pages, set up local development for a Mini App, or implement proactive messaging to users. Covers HTML boilerplate, mock for browser dev, JavaScript SDK (MainButton, SecondaryButton, BackButton, HapticFeedback, CloudStorage), bot setup via BotFather, server-side initData validation (Node/Python/Go), SPA navigation, Telegram Stars payments, and advanced APIs (location, QR, fullscreen, accelerometer).",
+      "has_scripts": true,
+      "has_references": true,
+      "has_assets": true,
+      "has_agents": false,
+      "has_evals": true
+    }
+  ],
+  "plugin_name": "telegram-webapps",
+  "marketplace_name": "telegram-webapps-marketplace",
+  "display_name": "Telegram Mini Apps",
+  "description": "Build Telegram Mini Apps (Web Apps) \u2014 interactive web applications embedded inside Telegram. Covers the full stack: HTML boilerplate, browser dev mock, JavaScript SDK, BotFather setup, initData validation (Node/Python/Go), SPA navigation, Telegram Stars payments, and advanced APIs.",
+  "version": "0.1.0",
+  "author_name": "Yaniv Golan",
+  "author_email": "yaniv@golan.name",
+  "github_owner": "yaniv-golan",
+  "github_repo": "telegram-webapps-skill",
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "mini-apps",
+    "web-apps",
+    "twa",
+    "bot",
+    "javascript",
+    "python",
+    "payments",
+    "stars"
+  ],
+  "category": "bots",
+  "formats": [
+    "universal"
+  ],
+  "targets": []
+}

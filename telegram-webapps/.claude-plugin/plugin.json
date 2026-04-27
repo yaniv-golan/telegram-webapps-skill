@@ -1,0 +1,23 @@
+{
+  "name": "telegram-webapps",
+  "version": "0.1.0",
+  "description": "Build Telegram Mini Apps (Web Apps) \u2014 interactive web applications embedded inside Telegram. Covers the full stack: HTML boilerplate, browser dev mock, JavaScript SDK, BotFather setup, initData validation (Node/Python/Go), SPA navigation, Telegram Stars payments, and advanced APIs.",
+  "author": {
+    "name": "Yaniv Golan",
+    "email": "yaniv@golan.name"
+  },
+  "repository": "https://github.com/yaniv-golan/telegram-webapps-skill",
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "mini-apps",
+    "web-apps",
+    "twa",
+    "bot",
+    "javascript",
+    "python",
+    "payments",
+    "stars"
+  ],
+  "skills": "./skills"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "telegram-webapps-marketplace",
+  "owner": {
+    "name": "Yaniv Golan",
+    "email": "yaniv@golan.name"
+  },
+  "metadata": {
+    "description": "Build Telegram Mini Apps (Web Apps) \u2014 interactive web applications embedded inside Telegram. Covers the full stack: HTML boilerplate, browser dev mock, JavaScript SDK, BotFather setup, initData validation (Node/Python/Go), SPA navigation, Telegram Stars payments, and advanced APIs.",
+    "version": "0.1.0",
+    "pluginRoot": "./telegram-webapps"
+  },
+  "plugins": [
+    {
+      "name": "telegram-webapps",
+      "source": "./telegram-webapps",
+      "description": "Build Telegram Mini Apps (Web Apps) \u2014 interactive web applications embedded inside Telegram. Covers the full stack: HTML boilerplate, browser dev mock, JavaScript SDK, BotFather setup, initData validation (Node/Python/Go), SPA navigation, Telegram Stars payments, and advanced APIs.",
+      "author": {
+        "name": "Yaniv Golan",
+        "email": "yaniv@golan.name"
+      },
+      "category": "bots",
+      "tags": [
+        "telegram",
+        "mini-apps",
+        "web-apps",
+        "twa",
+        "bot",
+        "javascript",
+        "python",
+        "payments",
+        "stars"
+      ]
+    }
+  ]
+}
